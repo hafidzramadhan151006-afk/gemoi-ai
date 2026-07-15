@@ -1,0 +1,2 @@
+# gemoi-ai
+project wowok
